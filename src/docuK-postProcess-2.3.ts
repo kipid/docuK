@@ -439,10 +439,6 @@ ${!document.querySelector(".tistory-bar-login") ? `<div class="button darkred" o
 	};
 
 	// ShortKeys (including default 'processShortcut(event)' of tistory.)
-	m.$fdList = $("#wrap, #header, #shortkey, .promoting, .change-docuK-style, #content, #container, #wrapContent, .docuK .sec>h1, .docuK .sec>h2, .docuK .subsec>h3, .docuK .subsubsec>h4, .docuK-con, .article-reply, .article-reply ul.tt-list-reply>li.tt-item-reply, #disqus_thread, #page-views-chart, .area-aside, .box-profile, .box-category, .box-recent, .box-reply, .box-notice, .box-plugins, .box-archive, .box-calendar, .box-visit, .box-tag, #footer, .adsbygoogle"); // Ordered automatically by jQuery.
-	m.fdList = m.$fdList.get().sort((a, b) => {
-		return $(a).offset().top - $(b).offset().top;
-	});
 	m.$tocs = $(".docuK>.sec").has(".toc");
 	m.$rras = $(".docuK>.sec").has("ol.refs");
 	m.goOn = false;
@@ -897,8 +893,8 @@ svg: {
 		setTimeout(function () {
 			m.$logAll.hide();
 			m.$window.scrollTop($(window.location.hash)?.offset()?.top ?? m.$window.scrollTop());
+			m.reNewAndReOn();
 		}, 2048);
-
 		m.reNewAndReOn();
 	}, 2048);
 });
