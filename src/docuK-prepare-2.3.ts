@@ -1159,7 +1159,7 @@ window.m = window.k = window.k || {}; // window.m can be asigned another JSON or
 		m.$floating_key.toggle();
 	};
 
-	m.promotingHTML = `<div class="docuK-con">
+	/*	m.promotingHTML = `<div class="docuK-con">
 <div class="button toggle-a-mess fRight cBoth order" onclick="k.toggleAMess(this)">Toggle <span class="bold underline">a</span> mess</div>
 <div class="cBoth"></div>
 <div class="p order promoting promoting-golfmoa">
@@ -1218,7 +1218,34 @@ window.m = window.k = window.k || {}; // window.m can be asigned another JSON or
 <a target="_blank" href="tel:01026832655">010-2683-2655</a>, <a target="_blank" href="tel:0314100424">031-410-0424</a>, <a target="_blank" href="tel:0314080424">031-408-0424</a><br/>
 <img src="https://kipid.s3.ap-northeast-2.amazonaws.com/kipid/%EC%9D%B4%EB%8F%99%EC%A7%91/OK24.png" alt="오케이 이사물류 (OK 24)" style="max-width:100%;height:auto"/><br/>
 </div>
-</div>`;
+</div>`; */
+	m.promotingHTML = `<div class="docuK-con">
+<div class="button toggle-a-mess fRight cBoth order" onclick="k.toggleAMess(this)">Toggle <span class="bold underline">a</span> mess</div>
+<div class="cBoth"></div>
+<div class="p order promoting">
+Recoeve.net (3S | Slow/Sexy/Sincere SNS) 가입시 20,000fin (10,000원 상당) 지급중. 선착순 100명까지만.<br/>
+<span class="en">Now giving 20,000 fin (about $7.54) to the first 100 sign-ups.</span><br/>
+<br/>
+뮤직 비디오들을 끊김없이/광고없이 즐겨보세요.<br/>
+<span class="en">Enjoy music videos without interruption or ads.</span><br/>
+[Music/Break]--K-Pop of kipid's Recoeve.net:<br/>
+<a target="_blank" href="https://recoeve.net/user/kipid?cat=%5BMusic%2FBreak%5D--K-Pop#headPlay">https://recoeve.net/user/kipid?cat=[Music/Break]--K-Pop#headPlay</a><br/>
+(cat)egory=[Music/Break]--K-Pop (First '--' means SubCat, and ';' means splitter of cats.)<br/>
+To the #headPlay<br/>
+<br/>
+뇌를 정리해보세요. 계층적이면서도 멀티 카테고리화가 가능합니다.<br/>
+<span class="en">Organize your brain. Use the hierarchical and multi-category structure.</span><br/>
+[Physics/Math/Science]--Physics of kipid's Recoeve.net:<br/>
+<a target="_blank" href="https://recoeve.net/user/kipid?cat=%5BPhysics%2FMath%2FScience%5D--Physics#headPlay">https://recoeve.net/user/kipid?cat=[Physics/Math/Science]--Physics#headPlay</a><br/>
+(cat)egory=[Physics/Math/Science]--Physics (First '--' means SubCat, and ';' means splitter of cats.)<br/>
+To the #headPlay
+<br/>
+추천 받기 (단축키 R) 를 누르시면 자신이 점수 메긴것들로 이웃 (이웃보기 단축키 B) 을 자동으로 찾아주고 그 이웃들로부터 추천을 받을 수 있습니다.<br/>
+<span class="en">Press 'R' to get recommendations, and it will automatically find neighbors (shortcut key B) based on what you have rated, and you can get recommendations from those neighbors.</span><br/>
+<br/>
+</div>
+</div>
+`;
 
 	m.promoting = function (id: string): string {
 		let res = `<div class="docuK-con"><div class="button toggle-a-mess fRight cBoth order" onclick="k.toggleAMess(this)">Toggle <span class="bold underline">a</span> mess</div>
