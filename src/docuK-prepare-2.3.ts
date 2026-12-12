@@ -1242,7 +1242,6 @@ To the #headPlay<br/>
 <br/>
 추천 받기 (단축키 R) 를 누르시면 자신이 점수 메긴것들로 이웃 (이웃보기 단축키 B) 을 자동으로 찾아주고 그 이웃들로부터 추천을 받을 수 있습니다.<br/>
 <span class="en">Press 'R' to get recommendations, and it will automatically find neighbors (shortcut key B) based on what you have rated, and you can get recommendations from those neighbors.</span><br/>
-<br/>
 </div>
 </div>
 `;
