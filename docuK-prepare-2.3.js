@@ -19,7 +19,7 @@ To the #headPlay<br/>
 [Physics/Math/Science]--Physics of kipid's Recoeve.net:<br/>
 <a target="_blank" href="https://recoeve.net/user/kipid?cat=%5BPhysics%2FMath%2FScience%5D--Physics#headPlay">https://recoeve.net/user/kipid?cat=[Physics/Math/Science]--Physics#headPlay</a><br/>
 (cat)egory=[Physics/Math/Science]--Physics (First '--' means SubCat, and ';' means splitter of cats.)<br/>
-To the #headPlay
+To the #headPlay<br/>
 <br/>
 \uCD94\uCC9C \uBC1B\uAE30 (\uB2E8\uCD95\uD0A4 R) \uB97C \uB204\uB974\uC2DC\uBA74 \uC790\uC2E0\uC774 \uC810\uC218 \uBA54\uAE34\uAC83\uB4E4\uB85C \uC774\uC6C3 (\uC774\uC6C3\uBCF4\uAE30 \uB2E8\uCD95\uD0A4 B) \uC744 \uC790\uB3D9\uC73C\uB85C \uCC3E\uC544\uC8FC\uACE0 \uADF8 \uC774\uC6C3\uB4E4\uB85C\uBD80\uD130 \uCD94\uCC9C\uC744 \uBC1B\uC744 \uC218 \uC788\uC2B5\uB2C8\uB2E4.<br/>
 <span class="en">Press 'R' to get recommendations, and it will automatically find neighbors (shortcut key B) based on what you have rated, and you can get recommendations from those neighbors.</span><br/>
